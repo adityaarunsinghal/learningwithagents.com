@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "sourceSha": "b1fd95f8b5dda0aa3f58dd9945379b48f1619074",
-  "sourceDigest": "0225e7b2bd7a899b50bc28e3de809ae2133170d6b3bd7925890ce36227da0eca",
-  "releaseId": "b1fd95f8b5dda0aa3f58dd9945379b48f1619074-45323721475",
-  "runId": "45323721475",
+  "sourceSha": "d22c97d1bd0646a9acc101717f31ba8194aa8583",
+  "sourceDigest": "78a61bf3515fcdd411737ba8f163361c63023d9a9b9759beb16c1f4a994b6bbf",
+  "releaseId": "d22c97d1bd0646a9acc101717f31ba8194aa8583-50857278447",
+  "runId": "50857278447",
   "role": "workshops",
   "routeMapVersion": 1,
   "files": {
